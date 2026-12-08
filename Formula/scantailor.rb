@@ -1,12 +1,12 @@
 class Scantailor < Formula
   desc "Scantailor (Advanced) : bookscan images processor"
-  homepage "https://github.com/vigri/scantailor-advanced"
+  homepage "https://github.com/scantailor-advanced/scantailor-advanced"
 
-  url "https://github.com/vigri/scantailor-advanced/archive/refs/tags/v1.0.19.tar.gz"
+  url "https://github.com/scantailor-advanced/scantailor-advanced/archive/refs/tags/v1.0.19.tar.gz"
   sha256 "db41c3a1ba0ecfc00a40a4efe2bcc9d2abb71ecb77fdc873ae6553b07a228370"
   version "1.0.19"
 
-  head "https://github.com/vigri/scantailor-advanced.git"
+  head "https://github.com/scantailor-advanced/scantailor-advanced.git"
 
   depends_on "boost"
   depends_on "qt6"
